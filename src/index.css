@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  /* Disabling the opacity default classes */
+  --opacity-*: initial;
+
+  /* Custom opacity variable */
+  --opacity-custom: 0.5;
+}
